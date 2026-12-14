@@ -34,6 +34,8 @@ Bir insanın hayal ettiği, bir yapay zekânın kodladığı ve birlikte şekill
 
 `index.html` uygulamanın tüm HTML, CSS ve JavaScript kodunu içerir; doğrudan düzenlenebilir. Temel kullanım için derleme, sunucu veya kurulum gerekmez.
 
+Ajan geliştiricileri için [Drawing API kılavuzu](svg-drawing-core/DRAWING_API.md) ve [JSON komut şeması](svg-drawing-core/drawing-api-schema.json) depoda bulunmaktadır.
+
 ## Sürüm ve sınırlar
 
 Yayın adayı v0.14.0 (SVG v0.13 + ilk Agent Runtime entegrasyonu). Tüm SVG standartları ve geometrik uç durumlar desteklenmez. Eğri Boolean işlemleri yaklaşık hesaplanır. WebGPU/WebLLM ve Ollama adaptörleri deneysel olup model ağırlıkları dahil değildir; gerçek model çıkarımı bu sürümde doğrulanmamıştır. Agent Runtime bağımsız bir proje olarak geliştirilmektedir; bu ilk entegrasyon anlık görüntüsüdür.
