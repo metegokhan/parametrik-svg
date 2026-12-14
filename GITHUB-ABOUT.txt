@@ -1,0 +1,1 @@
+Browser-based parametric SVG & Sketch editor. Icons and parts, simple and parametric. Imagined by Mete, vibe coded with ChatGPT.
